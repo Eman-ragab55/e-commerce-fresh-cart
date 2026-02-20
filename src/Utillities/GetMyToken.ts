@@ -6,7 +6,7 @@ export default async function GetMyToken() {
 
     let decodeToken =
         (await cookies()).get("next-auth.session-token")?.value ||
-        (await cookies()).get("__secure-next-auth.session-token")?.value;
+        (await cookies()).get("__Secure-next-auth.session-token")?.value;
 
 
 
